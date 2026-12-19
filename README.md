@@ -1,1 +1,0 @@
-# sistema_experto_GM

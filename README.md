@@ -6,9 +6,9 @@ En esta práctica he utilizado lógica difusa para calcular la temperatura del h
 
 - `bc_galletas.clp`: base de conocimientos, con los conjuntos difusos y las tres reglas.
 - `bh_galletas.clp`: base de hechos, con el índice cromático 6.
-- `imagenes/indice_cromatico_y_temperatura_original.jpg`: gráficos hechos a mano.
-- `imagenes/funciones_pertenencia_mejoradas.png`: gráficos pasados a limpio.
-- `imagenes/ejecucion_fuzzyclips.webp`: captura con los resultados de FuzzyCLIPS.
+- `grados_pertenencia.webp`: gráficos hechos a mano.
+- `imagen_mejorada.png`: gráficos mejorados por ChatGPT
+- `captura_fuzzyclips.png`: captura con los resultados de FuzzyCLIPS.
 
 ## 1. Funciones de pertenencia
 
@@ -16,11 +16,11 @@ La **entrada** es el índice cromático (de 0 a 10) y la **salida** es la temper
 
 **Gráficos originales:**
 
-![Gráficos a mano](imagenes/indice_cromatico_y_temperatura_original.jpg)
+![Gráficos a mano](grados_pertenencia.webp)
 
 **Gráficos mejorados:**
 
-![Funciones de pertenencia](imagenes/funciones_pertenencia_mejoradas.png)
+![Funciones de pertenencia](imagen_mejorada.png)
 
 Las reglas son:
 
@@ -102,7 +102,7 @@ En mi ejecución, la temperatura aparece como el hecho `f-4`. Para obtener los r
 (maximum-defuzzify 4)
 ```
 
-![Ejecución de FuzzyCLIPS](imagenes/ejecucion_fuzzyclips.webp)
+![Ejecución de FuzzyCLIPS](captura_fuzzyclips.png)
 
 | Método | Manual | FuzzyCLIPS |
 |---|---:|---:|
